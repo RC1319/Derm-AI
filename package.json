@@ -1,0 +1,12 @@
+{
+  "name": "dermai-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DermAI - Skin Lesion Cancer Detection System",
+  "scripts": {
+    "dev": "npm --prefix \"dermai- source code\" run dev",
+    "build": "npm --prefix \"dermai- source code\" run build",
+    "preview": "npm --prefix \"dermai- source code\" run preview",
+    "backend": "python \"backend dermai/app.py\""
+  }
+}
