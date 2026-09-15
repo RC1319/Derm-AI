@@ -1,6 +1,4 @@
-# Derm-AI
-Derm AI : Skin lesion detection using image processing and binary classification 
-# DermAI – AI-Powered Skin Lesion Classification
+# DermAI – AI-Powered Skin Lesion detection using image processing and binary classification
 
 DermAI is an AI-powered skin lesion classification web application designed to assist in the preliminary analysis of skin lesion images. The project uses machine learning and image processing techniques to classify skin lesions and provide prediction results through a user-friendly web interface.
 
